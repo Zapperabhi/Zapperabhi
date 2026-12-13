@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var t=localStorage.getItem("tmp-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="images/favicon.svg">
+<title>Price Tracker · Track My Phone</title>
+<meta name="description" content="Price history of popular phones in India on Amazon and Flipkart.">
+</head>
+<body>
+<main class="wrap" id="app">
+<div class="section-head">
+  <div><h1>Price Tracker</h1><p class="muted">Best price across Amazon &amp; Flipkart, checked every 2 days. Change shown vs. one week earlier.</p></div>
+  <select class="input" id="sort" aria-label="Sort">
+    <option value="drop">Biggest drop first</option>
+    <option value="low">Price: low to high</option>
+    <option value="high">Price: high to low</option>
+  </select>
+</div>
+<div id="notice"></div>
+<div class="chips" id="brands" style="margin-bottom:20px"></div>
+<div class="price-list" id="list"></div>
+</main>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/prices.js"></script>
+</body>
+</html>

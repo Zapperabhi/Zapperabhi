@@ -1,0 +1,193 @@
+[
+  {
+    "id": "xiaomi-18-pro",
+    "brand": "Xiaomi",
+    "name": "Xiaomi 18 Pro",
+    "image": "images/upcoming/xiaomi-18-pro.svg",
+    "status": "confirmed",
+    "expectedLaunch": "Dec 2026 – Jan 2027",
+    "expectedPrice": null,
+    "summary": "Xiaomi has confirmed the 18 Pro for India. Reports disagree on timing: some tip mid-December 2026, others January 2027.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA (next-gen Snapdragon flagship expected)",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-08",
+        "type": "news",
+        "title": "India launch confirmed, date still unclear",
+        "text": "Roundups list the Xiaomi 18 Pro as officially confirmed for India, tipped for December 15–17 by one report and January 2027 by another.",
+        "source": "https://www.gizbot.com/mobile/news/upcoming-phones-in-india-december-2026-motorola-signature-27-iqoo-16-xiaomi-18-pro-129995.html"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "iqoo-16",
+    "brand": "iQOO",
+    "name": "iQOO 16 / 16s",
+    "image": "images/upcoming/iqoo-16.svg",
+    "status": "confirmed",
+    "launchDate": "2027-01-07",
+    "expectedLaunch": "7 Jan 2027",
+    "expectedPrice": null,
+    "summary": "iQOO 16 and iQOO 16s are set to launch on 7 January 2027.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-08",
+        "type": "news",
+        "title": "Launch date: 7 January 2027",
+        "text": "The iQOO 16 and iQOO 16s are reported to launch on January 7, 2027.",
+        "source": "https://www.smartprix.com/bytes/upcoming-smartphone-launches-in-india-december-2026/"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "oppo-reno-17",
+    "brand": "OPPO",
+    "name": "OPPO Reno 17",
+    "image": "images/upcoming/oppo-reno-17.svg",
+    "status": "rumored",
+    "expectedLaunch": "Late Dec 2026 – early Jan 2027",
+    "expectedPrice": 70000,
+    "summary": "Tipped for global markets including India, possibly on 23 December. The Reno 17 Pro may skip India this year.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "~₹70,000 (leak, unconfirmed)"
+    },
+    "updates": [
+      {
+        "date": "2026-12-05",
+        "type": "leak",
+        "title": "Tipped for 23 December, ~₹70,000",
+        "text": "One report tips a 23 December launch including India; other leaks point to early January. Leaked price around ₹70,000 is unconfirmed.",
+        "source": "https://nokiamob.net/2026/12/05/brace-your-wallet-here-are-the-5-biggest-flagship-and-mid-range-phones-launching-in-india-in-december-2026/"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "oneplus-16r",
+    "brand": "OnePlus",
+    "name": "OnePlus 16R",
+    "image": "images/upcoming/oneplus-16r.svg",
+    "status": "rumored",
+    "expectedLaunch": "Late Dec 2026 – Jan 2027",
+    "expectedPrice": null,
+    "summary": "Not officially announced yet. Estimates range from late December 2026 to January 2027.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-08",
+        "type": "leak",
+        "title": "No official word yet",
+        "text": "OnePlus has not confirmed details or an India date for the 16R; reports estimate late Dec 2026 to Jan 2027.",
+        "source": "https://www.businessoutreach.in/best-upcoming-smartphones-in-india/"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "samsung-galaxy-s27",
+    "brand": "Samsung",
+    "name": "Galaxy S27 series",
+    "image": "images/upcoming/samsung-galaxy-s27.svg",
+    "status": "rumored",
+    "expectedLaunch": "Jan – Feb 2027",
+    "expectedPrice": null,
+    "summary": "Galaxy S27, S27 Pro and S27 Ultra are expected between early January and late February 2027. No date from Samsung yet.",
+    "specs": {
+      "Models": "S27, S27 Pro, S27 Ultra (reported)",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-08",
+        "type": "leak",
+        "title": "Launch window: Jan–Feb 2027",
+        "text": "Reports expect the Galaxy S27 lineup between early January and late February 2027.",
+        "source": "https://www.gizbot.com/mobile/news/samsung-galaxy-s27-s27-pro-s27-ultra-launch-date-price-in-india-specs-leaks-130011.html"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "redmi-note-17",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 17 series",
+    "image": "images/upcoming/redmi-note-17.svg",
+    "status": "rumored",
+    "expectedLaunch": "Jan 2027 (leak)",
+    "expectedPrice": null,
+    "summary": "Leaks suggest the next Redmi Note series could reach India in January 2027.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-08",
+        "type": "leak",
+        "title": "Possible January 2027 India launch",
+        "text": "Based on leaks, the Redmi Note 17 lineup may arrive in India in January 2027.",
+        "source": "https://www.timesbull.com/5-new-phones-launching-in-january-2027-iqoo-xiaomi-redmi-and-realme/"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "motorola-signature-27",
+    "brand": "Motorola",
+    "name": "Motorola Signature 27",
+    "image": "images/upcoming/motorola-signature-27.svg",
+    "status": "launched",
+    "launchDate": "2026-12-09",
+    "expectedLaunch": "9 Dec 2026",
+    "expectedPrice": null,
+    "summary": "Launch date was confirmed for 9 December 2026. Update with the final price and specs.",
+    "specs": {
+      "Display": "TBA",
+      "Chipset": "TBA",
+      "Cameras": "TBA",
+      "Battery": "TBA",
+      "India price": "TBA"
+    },
+    "updates": [
+      {
+        "date": "2026-12-01",
+        "type": "official",
+        "title": "Launch date confirmed: 9 December",
+        "text": "Motorola Signature 27 listed with a confirmed 9 December 2026 launch.",
+        "source": "https://www.smartprix.com/bytes/upcoming-smartphone-launches-in-india-december-2026/"
+      }
+    ],
+    "media": []
+  }
+]

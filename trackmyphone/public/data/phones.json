@@ -1,0 +1,95 @@
+[
+  {
+    "id": "motorola-edge-60-pro",
+    "brand": "Motorola",
+    "name": "Edge 60 Pro",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/motorola-edge-60-pro.svg",
+    "launchPrice": 29999,
+    "highlights": ["120Hz pOLED display", "Dimensity 8350", "50MP OIS camera", "6000mAh battery"],
+    "stores": {
+      "amazon": { "productUrl": "" },
+      "flipkart": { "productUrl": "" }
+    }
+  },
+  {
+    "id": "oneplus-nord-5",
+    "brand": "OnePlus",
+    "name": "Nord 5",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/oneplus-nord-5.svg",
+    "launchPrice": 31999,
+    "highlights": ["Snapdragon 8s Gen 3", "144Hz AMOLED", "Fast charging"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "poco-x7-pro",
+    "brand": "POCO",
+    "name": "X7 Pro",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/poco-x7-pro.svg",
+    "launchPrice": 27999,
+    "highlights": ["Dimensity 8400 Ultra", "6550mAh battery", "1.5K AMOLED"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "redmi-note-15-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 15 Pro",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/redmi-note-15-pro.svg",
+    "launchPrice": 26999,
+    "highlights": ["AMOLED display", "Big battery", "IP rating"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "samsung-galaxy-a36",
+    "brand": "Samsung",
+    "name": "Galaxy A36 5G",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/samsung-galaxy-a36.svg",
+    "launchPrice": 33999,
+    "highlights": ["6 years of updates", "Super AMOLED 120Hz", "IP67"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "samsung-galaxy-s24-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S24 FE",
+    "variant": "8GB / 128GB",
+    "image": "images/phones/samsung-galaxy-s24-fe.svg",
+    "launchPrice": 59999,
+    "highlights": ["Flagship-style cameras", "Galaxy AI", "IP68"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "google-pixel-9a",
+    "brand": "Google",
+    "name": "Pixel 9a",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/google-pixel-9a.svg",
+    "launchPrice": 49999,
+    "highlights": ["Tensor G4", "Pixel camera", "7 years of updates"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "iqoo-z11",
+    "brand": "iQOO",
+    "name": "Z11",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/iqoo-z11.svg",
+    "launchPrice": 39999,
+    "highlights": ["Performance focused", "Big battery", "120Hz AMOLED"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  },
+  {
+    "id": "nothing-phone-4b",
+    "brand": "Nothing",
+    "name": "Phone (4b)",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/nothing-phone-4b.svg",
+    "launchPrice": 31999,
+    "highlights": ["Glyph design", "Clean Nothing OS", "AMOLED 120Hz"],
+    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+  }
+]

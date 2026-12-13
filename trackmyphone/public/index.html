@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var t=localStorage.getItem("tmp-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="images/favicon.svg">
+<title>Track My Phone</title>
+<meta name="description" content="Upcoming phone leaks and price tracking for popular phones in India.">
+</head>
+<body>
+<main class="wrap" id="app">
+<section class="hero">
+  <h1>New phones, leaks &amp; price drops — in one place.</h1>
+  <p class="lead">Follow phones before they launch, and see how prices of popular phones (₹20k–₹80k) move on Amazon and Flipkart.</p>
+  <div class="big-cards">
+    <a class="big-card leaks" href="upcoming.html">
+      <span class="icon">🔮</span>
+      <h2>Upcoming &amp; Leaked Phones</h2>
+      <span class="muted">Launch dates, leaked specs, expected India price, images, videos and tweets.</span>
+      <span class="go">See upcoming phones →</span>
+    </a>
+    <a class="big-card prices" href="prices.html">
+      <span class="icon">📉</span>
+      <h2>Price Tracker</h2>
+      <span class="muted">Price history graphs, weekly changes, brand-wise lists and buy links.</span>
+      <span class="go">Track prices →</span>
+    </a>
+  </div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>Biggest price changes this week</h2><a href="prices.html">All phones →</a></div>
+  <div class="price-list" id="movers"></div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>Launching soon</h2><a href="upcoming.html">All upcoming →</a></div>
+  <div class="grid grid-3" id="soon"></div>
+</section>
+</main>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
