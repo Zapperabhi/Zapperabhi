@@ -212,6 +212,67 @@
     }
   },
   {
+    "id": "realme-16-pro-plus",
+    "segment": "under-50k",
+    "brand": "realme",
+    "name": "16 Pro+",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/realme-16-pro-plus.jpg",
+    "launchDate": "2026-01-06",
+    "launchPrice": 41999,
+    "tagline": "200MP periscope camera and a 7,000mAh battery",
+    "specs": {
+      "Display": "6.8-inch AMOLED, 144Hz",
+      "Processor": "Snapdragon 7 Gen 4",
+      "Rear camera": "200MP periscope + 50MP + 8MP",
+      "Front camera": "50MP",
+      "Battery": "7,000mAh, 80W charging",
+      "Build": "IP69"
+    },
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/realme-16-pro-plus-and-16-pro-launched-in-india-check-price-and-specs-here.html",
+      "https://www.91mobiles.com/hub/realme-16-pro-plus-launched-india-price-specifications/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GC5W5RPP"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/realme-16-pro-5g/p/itmf8e5c193facd1?pid=MOBHGT68YJGMF89K"
+      }
+    }
+  },
+  {
+    "id": "oppo-reno15",
+    "segment": "under-50k",
+    "brand": "OPPO",
+    "name": "Reno15",
+    "variant": "8GB / 256GB",
+    "image": "images/phones/oppo-reno15.jpg",
+    "launchDate": "2026-01-08",
+    "launchPrice": 45999,
+    "tagline": "Slim, tough body with a 6,500mAh battery and wireless charging",
+    "specs": {
+      "Display": "6.59-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 7 Gen 4",
+      "Rear camera": "50MP triple camera",
+      "Battery": "6,500mAh, 80W wired + 50W wireless",
+      "Build": "IP66 + IP68 + IP69"
+    },
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/oppo-reno-15-pro-15-pro-mini-and-15-launched-in-india-check-price-and-specs.html",
+      "https://gadgets.beebom.com/news/oppo-reno-15-launched-in-india-key-specs-price-availability"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GVNHWQPB"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/oppo-reno15-5g-aurora-blue-256-gb/p/itm37cc91d1c2807?pid=MOBHGZZ9TYSGJU8W"
+      }
+    }
+  },
+  {
     "id": "vivo-v70",
     "segment": "under-80k",
     "brand": "vivo",
