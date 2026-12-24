@@ -17,8 +17,18 @@
       "Battery": "7,200mAh, 44W charging",
       "Build": "IP68 + IP69, IR blaster"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/vivo-t5x-with-7200-mah-battery-mediatek-dimensity-7400-turbo-launched-check-india-price-specs.html", "https://www.gizbot.com/features/best-phones-under-30000-india-december-2026-after-price-hikes-130489.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/vivo-t5x-with-7200-mah-battery-mediatek-dimensity-7400-turbo-launched-check-india-price-specs.html",
+      "https://www.gizbot.com/features/best-phones-under-30000-india-december-2026-after-price-hikes-130489.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GTTXP6WF"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/vivo-t5x-5g-star-silver-128-gb/p/itm7da8aa253e72b"
+      }
+    }
   },
   {
     "id": "poco-x7-pro",
@@ -38,8 +48,18 @@
       "Battery": "6,550mAh, 90W charging",
       "Build": "IP68 + IP69"
     },
-    "sources": ["https://www.croma.com/unboxed/poco-x7-pro-poco-x7-launched", "https://www.geekman.in/best-phones-under-30000-in-india/"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.croma.com/unboxed/poco-x7-pro-poco-x7-launched",
+      "https://www.geekman.in/best-phones-under-30000-in-india/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": ""
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/poco-x7-pro-5g-obsidian-black-256-gb/p/itm94b2adca01f05"
+      }
+    }
   },
   {
     "id": "realme-p4-power",
@@ -59,8 +79,18 @@
       "Battery": "10,001mAh, 80W charging",
       "Build": "IP66 + IP68 + IP69"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/realme-p4-power-with-10001-mah-battery-launched-in-india-check-price-and-specs.html", "https://www.gizbot.com/features/best-phones-under-30000-india-december-2026-after-price-hikes-130489.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/realme-p4-power-with-10001-mah-battery-launched-in-india-check-price-and-specs.html",
+      "https://www.gizbot.com/features/best-phones-under-30000-india-december-2026-after-price-hikes-130489.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GM1K41NJ"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/realme-p4-power-5g-transblue-128-gb/p/itm49784b322aad0?pid=MOBHJHSH4HHMYHEG"
+      }
+    }
   },
   {
     "id": "moto-edge-70-fusion",
@@ -80,8 +110,17 @@
       "Battery": "7,000mAh silicon-carbon, 68W charging",
       "Software": "Moto AI 2.0, 3 OS updates"
     },
-    "sources": ["https://www.91mobiles.com/hub/motorola-edge-70-fusion-launched-india-price-specifications/"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.91mobiles.com/hub/motorola-edge-70-fusion-launched-india-price-specifications/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GRN2NQGZ"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/motorola-edge-70-fusion-snapdragon-pantone-orient-blue-256-gb/p/itm7a27850cff10e"
+      }
+    }
   },
   {
     "id": "iqoo-15r",
@@ -99,8 +138,18 @@
       "Battery": "7,600mAh",
       "Best for": "Gaming and raw performance"
     },
-    "sources": ["https://www.businesstoday.in/technology/news/story/iqoo-15r-launched-in-india-with-snapdragon-8-gen-5-soc-price-starts-at-rs-44999-517744-2026-02-24", "https://www.91mobiles.com/hub/iqoo-15r-vs-oneplus-15r-price-specifications-comparison/"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.businesstoday.in/technology/news/story/iqoo-15r-launched-in-india-with-snapdragon-8-gen-5-soc-price-starts-at-rs-44999-517744-2026-02-24",
+      "https://www.91mobiles.com/hub/iqoo-15r-vs-oneplus-15r-price-specifications-comparison/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0HCB1Z9BR"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/iqoo-15r-5g-dark-knight-256-gb/p/itm7bc8aee18f590"
+      }
+    }
   },
   {
     "id": "nothing-phone-4a-pro",
@@ -120,8 +169,18 @@
       "Battery": "5,400mAh, 50W charging",
       "Software": "Nothing OS 4.1 (Android 16)"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/nothing-phone-4a-pro-and-phone-4a-launched-in-india-check-price-specs-availability-and-more.html", "https://www.91mobiles.com/hub/nothing-phone-4a-series-launched-india-price-specifications/"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/nothing-phone-4a-pro-and-phone-4a-launched-in-india-check-price-specs-availability-and-more.html",
+      "https://www.91mobiles.com/hub/nothing-phone-4a-series-launched-india-price-specifications/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GRG8SKTT"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/nothing-phone-4a-pro-silver-128-gb/p/itm4d004931f8d69"
+      }
+    }
   },
   {
     "id": "poco-x8-pro-max",
@@ -140,8 +199,17 @@
       "Battery": "9,000mAh, 100W charging",
       "Build": "IP69K"
     },
-    "sources": ["https://www.91mobiles.com/hub/poco-x8-pro-max-launched-in-india-price-specifications-sale-date/"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.91mobiles.com/hub/poco-x8-pro-max-launched-in-india-price-specifications-sale-date/"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0HDTBZY62"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/poco-x8-pro-max-white-256-gb/p/itm38fa4fd504c3f"
+      }
+    }
   },
   {
     "id": "vivo-v70",
@@ -160,8 +228,17 @@
       "Battery": "6,500mAh, 90W charging",
       "Build": "IP68 + IP69, ultrasonic fingerprint"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/vivo-v70-and-v70-elite-launched-in-india-check-price-specs-and-other-details.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/vivo-v70-and-v70-elite-launched-in-india-check-price-specs-and-other-details.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GHQM5JTH"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/vivo-v70-passion-red-256-gb/p/itmecfa7a31699de"
+      }
+    }
   },
   {
     "id": "oneplus-15r",
@@ -180,8 +257,18 @@
       "Front camera": "32MP",
       "Battery": "7,400mAh, 80W charging"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/oneplus-15r-with-snapdragon-8-gen-5-chipset-launched-in-india-check-price-specs-and-availability.html", "https://www.digit.in/news/mobile-phones/oneplus-16r-may-launch-in-india-soon-check-expected-price-specs-and-more.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/oneplus-15r-with-snapdragon-8-gen-5-chipset-launched-in-india-check-price-specs-and-availability.html",
+      "https://www.digit.in/news/mobile-phones/oneplus-16r-may-launch-in-india-soon-check-expected-price-specs-and-more.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0FZT1D63F"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/oneplus-15r-5g-charcoal-black-256-gb/p/itmc1c624041ba6c"
+      }
+    }
   },
   {
     "id": "galaxy-s26",
@@ -201,8 +288,18 @@
       "Battery": "4,000mAh, 25W charging",
       "Build": "IP68, Wi-Fi 7, One UI 8.5"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/samsung-galaxy-s26-and-galaxy-s26-plus-launched-in-india-check-price-and-specs.html", "https://www.mysmartprice.com/mobile/pricelist/best-phone-under-80000-price-list-in-india.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/samsung-galaxy-s26-and-galaxy-s26-plus-launched-in-india-check-price-and-specs.html",
+      "https://www.mysmartprice.com/mobile/pricelist/best-phone-under-80000-price-list-in-india.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GL88WCV8"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/samsung-galaxy-s26-5g-iwit-cobalt-violet-256-gb/p/itm13cd541fb67fe"
+      }
+    }
   },
   {
     "id": "vivo-x300-fe",
@@ -221,8 +318,18 @@
       "Battery": "6,500mAh, 90W wired + 40W wireless",
       "Size": "7.9mm thin, 190g"
     },
-    "sources": ["https://gadgets.beebom.com/news/vivo-x300-fe-launched-in-india-key-specifications-price-sale-date", "https://www.digit.in/news/mobile-phones/vivo-x300-ultra-and-x300-fe-launched-in-india-check-price-specs-and-more.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://gadgets.beebom.com/news/vivo-x300-fe-launched-in-india-key-specifications-price-sale-date",
+      "https://www.digit.in/news/mobile-phones/vivo-x300-ultra-and-x300-fe-launched-in-india-check-price-specs-and-more.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GX9K4H5Y"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/vivo-x300-fe/p/itm0c1929579cabb?pid=MOBHMKZ8KFFYHSZ5"
+      }
+    }
   },
   {
     "id": "iphone-17e",
@@ -241,7 +348,16 @@
       "Charging": "MagSafe / Qi2 15W, USB-C",
       "Build": "IP68, Ceramic Shield 2"
     },
-    "sources": ["https://www.digit.in/news/mobile-phones/apple-iphone-17e-launched-in-india-with-a19-chip-magsafe-and-more-upgrades-check-india-price-specs-and-more.html"],
-    "stores": { "amazon": { "productUrl": "" }, "flipkart": { "productUrl": "" } }
+    "sources": [
+      "https://www.digit.in/news/mobile-phones/apple-iphone-17e-launched-in-india-with-a19-chip-magsafe-and-more-upgrades-check-india-price-specs-and-more.html"
+    ],
+    "stores": {
+      "amazon": {
+        "productUrl": "https://www.amazon.in/dp/B0GQW31KLK"
+      },
+      "flipkart": {
+        "productUrl": "https://www.flipkart.com/apple-iphone-17e-white-256-gb/p/itmb0086ea331d77"
+      }
+    }
   }
 ]
