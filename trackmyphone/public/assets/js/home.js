@@ -7,6 +7,8 @@
     TMP.loadJSON("data/founders.json").catch(() => []),
   ]);
   const e = TMP.esc;
+  TMP.assignSegments(phones, history);
+  const liveSegs = TMP.SEGMENTS.filter((g) => phones.some((p) => p.segment === g.key));
 
   /* Hero: fan of phones that opens on load and spreads as you scroll */
   const fanPics = [phones[9], upcoming[3], phones[4], upcoming[1], phones[11]].filter(Boolean);
@@ -49,7 +51,7 @@
 
   /* Stats with count-up */
   const confirmed = upcoming.filter((u) => u.launchDate && u.launchDate.startsWith("2027-01")).length;
-  const stats = [[upcoming.length, "upcoming phones tracked"], [confirmed, "launching in Jan 2027"], [phones.length, "phones in the price tracker"], [3, "budget segments"]];
+  const stats = [[upcoming.length, "upcoming phones tracked"], [confirmed, "launching in Jan 2027"], [phones.length, "phones in the price tracker"], [liveSegs.length, "budget segments"]];
   document.getElementById("stats").innerHTML = stats.map(([n, l], i) =>
     `<div class="reveal" style="--d:${i * 0.08}s"><div class="big grad-text" data-count="${n}">${n}</div><div class="lbl">${l}</div></div>`).join("");
   const counters = document.querySelectorAll("[data-count]");
@@ -68,10 +70,10 @@
   document.getElementById("soon").innerHTML = sorted.map((u, i) => TMP.upcomingCard(u, i)).join("");
 
   /* Segments */
-  document.getElementById("segs").innerHTML = TMP.SEGMENTS.map((seg, i) => {
+  document.getElementById("segs").innerHTML = liveSegs.map((seg, i) => {
     const list = phones.filter((p) => p.segment === seg.key);
     return `<div class="card seg-tile reveal" style="--d:${i * 0.1}s">
-      <div><span class="muted small" style="font-weight:700">UNDER</span><div class="range">${seg.title.replace("Under ", "")}</div><div class="muted small">${e(seg.blurb)}</div></div>
+      <div><span class="muted small" style="font-weight:700">${seg.title.split(" ")[0].toUpperCase()}</span><div class="range">${seg.title.split(" ")[1]}</div><div class="muted small">${e(seg.blurb)}</div></div>
       <ul>${list.map((p) => {
         const s = TMP.priceSummary(history[p.id], p.launchPrice);
         return `<li><a href="price-phone.html?id=${encodeURIComponent(p.id)}"><img src="${e(p.image)}" alt="" loading="lazy"><span><span class="nm">${e(p.brand)} ${e(p.name)}</span><br><span class="muted small">${e(p.variant)}</span></span><span class="pr num">${s ? TMP.inr(s.current) : "—"}</span></a></li>`;

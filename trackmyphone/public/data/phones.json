@@ -124,7 +124,7 @@
   },
   {
     "id": "iqoo-15r",
-    "segment": "under-50k",
+    "segment": "under-80k",
     "brand": "iQOO",
     "name": "15R",
     "variant": "8GB / 256GB",
@@ -213,7 +213,7 @@
   },
   {
     "id": "vivo-v70",
-    "segment": "under-50k",
+    "segment": "under-80k",
     "brand": "vivo",
     "name": "V70",
     "variant": "8GB / 256GB",
@@ -303,7 +303,7 @@
   },
   {
     "id": "vivo-x300-fe",
-    "segment": "under-80k",
+    "segment": "above-80k",
     "brand": "vivo",
     "name": "X300 FE",
     "variant": "12GB / 256GB",

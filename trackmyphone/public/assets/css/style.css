@@ -207,6 +207,7 @@ svg.spark { display: block; }
 
 /* Segment tiles (home) */
 .seg-tiles { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+@media (min-width: 760px) { .seg-tiles { grid-template-columns: 1fr 1fr; } }
 .seg-tile { padding: 26px; display: flex; flex-direction: column; gap: 14px; }
 .seg-tile .range { font-size: 2rem; font-weight: 800; letter-spacing: -.03em; }
 .seg-tile ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }

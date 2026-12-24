@@ -10,7 +10,19 @@ const TMP = (() => {
     { key: "under-30k", title: "Under ₹30,000", short: "₹30k", blurb: "Value-for-money phones that punch way above their price." },
     { key: "under-50k", title: "Under ₹50,000", short: "₹50k", blurb: "The sweet spot: flagship features without the flagship bill." },
     { key: "under-80k", title: "Under ₹80,000", short: "₹80k", blurb: "Premium phones and compact flagships worth the money." },
+    { key: "above-80k", title: "Above ₹80,000", short: "₹80k+", blurb: "Flagships that cost more than ₹80,000 right now." },
   ];
+  const LIMITS = { "under-30k": 30000, "under-50k": 50000, "under-80k": 80000, "above-80k": Infinity };
+  // A phone's section follows its current price, so it moves by itself when the price changes.
+  // Prices up to ₹500 over a limit (₹30,499) still count as that budget.
+  function assignSegments(phones, history) {
+    for (const p of phones) {
+      const s = priceSummary((history || {})[p.id], p.launchPrice);
+      const price = s ? s.current : p.launchPrice;
+      p.segment = SEGMENTS.find((g) => price <= LIMITS[g.key] + 500).key;
+    }
+    return phones;
+  }
 
   async function loadJSON(path) {
     if (!cache[path]) {
@@ -176,5 +188,5 @@ const TMP = (() => {
     </a>`;
   }
 
-  return { STORES, SEGMENTS, loadJSON, inr, toDate, fmtDate, esc, param, buyUrl, bestOf, priceSummary, changePill, sparkline, mount, reveal, statusLabel, upcomingCard, priceCard };
+  return { STORES, SEGMENTS, assignSegments, loadJSON, inr, toDate, fmtDate, esc, param, buyUrl, bestOf, priceSummary, changePill, sparkline, mount, reveal, statusLabel, upcomingCard, priceCard };
 })();

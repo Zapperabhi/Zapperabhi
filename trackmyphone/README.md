@@ -23,7 +23,7 @@ trackmyphone/
 │  │  ├─ site.json             site name + affiliate IDs (empty for now)
 │  │  ├─ founders.json         the three founders: X handle, photo, short bio
 │  │  ├─ upcoming.json         upcoming phones (Jan 2027), specs, leaks, media
-│  │  ├─ phones.json           price-tracked phones, segment (under-30k/50k/80k), specs, store links
+│  │  ├─ phones.json           price-tracked phones, specs, store links (the budget section is worked out from the current price)
 │  │  └─ price-history.json    price points (launch + reported prices, then fetched prices)
 │  ├─ images/
 │  │  ├─ logo.svg, logo-mark.svg, favicon.svg   the Track My Phone logo
@@ -58,7 +58,7 @@ Then open http://localhost:8080. Opening the HTML file directly (double-click) w
 | Add an image | put it in `public/images/media/`, then `npm run add-media -- iqoo-16 images/media/file.jpg "Leaked render"` |
 | Change specs, price, status, launch date | edit `public/data/upcoming.json` |
 | Add a new upcoming phone | copy one block in `upcoming.json`, change `id` (lowercase-with-dashes) and fields |
-| Add a phone to the price tracker | copy one block in `phones.json`, set `"segment"` to `under-30k`, `under-50k` or `under-80k`, add its image (or run `npm run placeholders`) |
+| Add a phone to the price tracker | copy one block in `phones.json`, add its image (or run `npm run placeholders`) |
 | Change a founder's bio or photo | edit `public/data/founders.json` / replace the file in `public/images/founders/` |
 | Replace a placeholder image | put `xyz.jpg` in `public/images/phones/` and set `"image": "images/phones/xyz.jpg"` |
 | Add a price by hand | `npm run add-price -- google-pixel-9a flipkart 41999` |

@@ -1,6 +1,7 @@
 (async () => {
   await TMP.mount("prices");
   const [phones, hist] = await Promise.all([TMP.loadJSON("data/phones.json"), TMP.loadJSON("data/price-history.json")]);
+  TMP.assignSegments(phones, hist);
   const brands = ["All", ...[...new Set(phones.map((p) => p.brand))].sort((a, b) => a.localeCompare(b))];
   const q = TMP.param("brand");
   let brand = brands.includes(q) ? q : "All";

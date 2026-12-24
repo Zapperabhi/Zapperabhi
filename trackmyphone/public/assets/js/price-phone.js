@@ -8,6 +8,7 @@
   const e = TMP.esc;
   const h = allHistory[p.id] || [];
   const s = TMP.priceSummary(h, p.launchPrice);
+  TMP.assignSegments([p], allHistory);
   const last = s ? s.last : {};
   const seg = TMP.SEGMENTS.find((x) => x.key === p.segment);
   const specs = Object.entries(p.specs || {}).map(([k, v]) => `<tr><th>${e(k)}</th><td>${e(v)}</td></tr>`).join("");
