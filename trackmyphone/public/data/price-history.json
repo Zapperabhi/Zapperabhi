@@ -67,7 +67,7 @@
     },
     {
       "date": "2026-12-24",
-      "flipkart": 59738
+      "flipkart": 59736
     }
   ],
   "nothing-phone-4a-pro": [
@@ -100,6 +100,7 @@
     },
     {
       "date": "2026-12-24",
+      "amazon": 55380,
       "flipkart": 59999
     }
   ],
@@ -129,6 +130,10 @@
       "date": "2026-12-10",
       "price": 75999,
       "note": "Retail price reported in Dec 2026"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 75999
     }
   ],
   "vivo-x300-fe": [
