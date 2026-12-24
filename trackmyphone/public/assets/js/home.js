@@ -43,7 +43,7 @@
       <div class="avatar"><img src="${e(f.image)}" alt="${e(f.name)}" loading="lazy"></div>
       <div class="handle">${e(f.name)}</div>
       <div class="role">${e(f.role || "")}</div>
-      <p>${e(f.bio || "")}</p>
+      <p>${e(f.bio || "").replace(/@(\w{1,15})/g, '<a href="https://x.com/$1" target="_blank" rel="noopener">@$1</a>')}</p>
       <a class="x-link" href="https://x.com/${encodeURIComponent(f.handle)}" target="_blank" rel="noopener">𝕏 Follow @${e(f.handle)}</a>
     </div>`).join("");
 
