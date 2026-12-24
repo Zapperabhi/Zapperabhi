@@ -5,39 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("tmp-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
-<link rel="icon" href="images/favicon.svg">
-<title>Track My Phone</title>
-<meta name="description" content="Upcoming phone leaks and price tracking for popular phones in India.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7c3aed">
+<title>Track My Phone — upcoming phones, leaks & price tracker</title>
+<meta name="description" content="Upcoming phone leaks and launch dates for India, plus price tracking for the best phones under ₹30k, ₹50k and ₹80k.">
+<meta property="og:title" content="Track My Phone — upcoming phones, leaks & price tracker">
+<meta property="og:description" content="Upcoming phone leaks and launch dates for India, plus price tracking for the best phones under ₹30k, ₹50k and ₹80k.">
 </head>
 <body>
-<main class="wrap" id="app">
+<main id="app">
 <section class="hero">
-  <h1>New phones, leaks &amp; price drops — in one place.</h1>
-  <p class="lead">Follow phones before they launch, and see how prices of popular phones (₹20k–₹80k) move on Amazon and Flipkart.</p>
-  <div class="big-cards">
-    <a class="big-card leaks" href="upcoming.html">
-      <span class="icon">🔮</span>
-      <h2>Upcoming &amp; Leaked Phones</h2>
-      <span class="muted">Launch dates, leaked specs, expected India price, images, videos and tweets.</span>
-      <span class="go">See upcoming phones →</span>
-    </a>
-    <a class="big-card prices" href="prices.html">
-      <span class="icon">📉</span>
-      <h2>Price Tracker</h2>
-      <span class="muted">Price history graphs, weekly changes, brand-wise lists and buy links.</span>
-      <span class="go">Track prices →</span>
-    </a>
+  <div class="wrap">
+    <img class="hero-logo" src="images/logo-mark.svg" alt="">
+    <span class="eyebrow">India&#39;s smartphone tracker</span>
+    <h1>Every new phone.<br><span class="grad-text">Every price drop.</span></h1>
+    <p class="lead" style="margin:0 auto 28px">Leaks, launch dates and expected India prices before a phone arrives, and honest price tracking once it does.</p>
+    <div class="btn-row" style="justify-content:center">
+      <a class="btn btn-primary" href="upcoming.html">Upcoming phones</a>
+      <a class="btn btn-ghost" href="prices.html">Track prices</a>
+    </div>
+    <div class="phone-fan" id="fan" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Who&#39;s behind this</span>
+    <h2 class="reveal">An initiative by three people<br>who talk smartphones every day.</h2>
+    <p class="lead reveal">Track My Phone is built by three smartphone creators on X. We follow every leak, launch and price change, so you don&#39;t have to.</p>
+    <div class="founders" id="founders"></div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap"><div class="stats-band" id="stats"></div></div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Launching in January 2027</span><h2>Upcoming &amp; leaked phones</h2></div>
+      <a href="upcoming.html">See all with full specs →</a>
+    </div>
+    <div class="rail" id="soon"></div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Price tracker</span><h2>Best value, by budget.</h2></div>
+      <a href="prices.html">Open price tracker →</a>
+    </div>
+    <div class="seg-tiles" id="segs"></div>
   </div>
 </section>
 <section class="section">
-  <div class="section-head"><h2>Biggest price changes this week</h2><a href="prices.html">All phones →</a></div>
-  <div class="price-list" id="movers"></div>
-</section>
-<section class="section">
-  <div class="section-head"><h2>Launching soon</h2><a href="upcoming.html">All upcoming →</a></div>
-  <div class="grid grid-3" id="soon"></div>
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>Buying a phone soon?</h2>
+      <p class="lead" style="margin:0 auto 22px;color:rgba(255,255,255,.85)">Check what is launching next month and how prices have moved before you pay.</p>
+      <a class="btn" href="prices.html">Compare prices</a>
+    </div>
+  </div>
 </section>
 </main>
 <script src="assets/js/common.js"></script>

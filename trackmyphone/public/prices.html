@@ -5,25 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("tmp-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
-<link rel="icon" href="images/favicon.svg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7c3aed">
 <title>Price Tracker · Track My Phone</title>
-<meta name="description" content="Price history of popular phones in India on Amazon and Flipkart.">
+<meta name="description" content="Price tracking for the best value phones under ₹30,000, ₹50,000 and ₹80,000 in India, with price graphs and buy links.">
+<meta property="og:title" content="Price Tracker · Track My Phone">
+<meta property="og:description" content="Price tracking for the best value phones under ₹30,000, ₹50,000 and ₹80,000 in India, with price graphs and buy links.">
 </head>
 <body>
-<main class="wrap" id="app">
-<div class="section-head">
-  <div><h1>Price Tracker</h1><p class="muted">Best price across Amazon &amp; Flipkart, checked every 2 days. Change shown vs. one week earlier.</p></div>
-  <select class="input" id="sort" aria-label="Sort">
-    <option value="drop">Biggest drop first</option>
-    <option value="low">Price: low to high</option>
-    <option value="high">Price: high to low</option>
-  </select>
+<main id="app">
+<div class="wrap">
+  <header class="page-head center">
+    <span class="eyebrow reveal">Price tracker</span>
+    <h1 class="reveal">The right phone,<br><span class="grad-text">at the right price.</span></h1>
+    <p class="lead reveal">Four value-for-money picks in each budget. See today&#39;s price, how much it has changed since launch, and where to buy.</p>
+  </header>
+  <div class="chips reveal" id="brands" style="justify-content:center;margin:26px 0 8px"></div>
+  <div id="segments"></div>
 </div>
-<div id="notice"></div>
-<div class="chips" id="brands" style="margin-bottom:20px"></div>
-<div class="price-list" id="list"></div>
 </main>
 <script src="assets/js/common.js"></script>
 <script src="assets/js/prices.js"></script>

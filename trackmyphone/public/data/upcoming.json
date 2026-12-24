@@ -1,85 +1,199 @@
 [
   {
-    "id": "xiaomi-18-pro",
-    "brand": "Xiaomi",
-    "name": "Xiaomi 18 Pro",
-    "image": "images/upcoming/xiaomi-18-pro.svg",
-    "status": "confirmed",
-    "expectedLaunch": "Dec 2026 – Jan 2027",
-    "expectedPrice": null,
-    "summary": "Xiaomi has confirmed the 18 Pro for India. Reports disagree on timing: some tip mid-December 2026, others January 2027.",
+    "id": "motorola-razr-flex-27",
+    "brand": "Motorola",
+    "name": "Motorola Razr Flex 27",
+    "image": "images/upcoming/razr-flex.jpg",
+    "status": "teased",
+    "launchDate": "2027-01-06",
+    "expectedLaunch": "6 Jan 2027 (global reveal)",
+    "indiaLaunch": "Teased by Motorola India; India date not confirmed",
+    "expectedPrice": 150000,
+    "priceRange": "₹1.4 – 1.8 lakh (estimates)",
+    "summary": "Motorola's first wide book-style foldable, with stylus support. Motorola India has started teasing it ahead of the 6 January announcement.",
     "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA (next-gen Snapdragon flagship expected)",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
+      "Main display": "6.9-inch OLED, 165Hz, stylus support (leak)",
+      "Cover display": "4.97-inch OLED, 120Hz (leak)",
+      "Processor": "Snapdragon 8 Gen 5 (leak)",
+      "Rear camera": "Dual 50MP (leak)",
+      "Battery": "5,000mAh (leak)",
+      "Water resistance": "Unclear: IP68 per some leaks, none per others"
     },
     "updates": [
       {
-        "date": "2026-12-08",
-        "type": "news",
-        "title": "India launch confirmed, date still unclear",
-        "text": "Roundups list the Xiaomi 18 Pro as officially confirmed for India, tipped for December 15–17 by one report and January 2027 by another.",
-        "source": "https://www.gizbot.com/mobile/news/upcoming-phones-in-india-december-2026-motorola-signature-27-iqoo-16-xiaomi-18-pro-129995.html"
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "Motorola India starts teasing the Razr Flex 27",
+        "text": "Motorola has teased a 6 January 2027 announcement. Digit expects the India launch in late Q1 or before mid-Q2 2027.",
+        "source": "https://www.digit.in/news/mobile-phones/motorola-razr-flex-27-launch-date-teased-price-to-specs-what-to-expect-from-iphone-duo-and-galaxy-z-fold-8-rival.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "leak",
+        "title": "European price leaks at €1,510 – €1,799",
+        "text": "A European retailer listing reportedly showed €1,510; another leak says €1,799.",
+        "source": "https://www.techadvisor.com/article/3315725/motorola-razr-flex-27-release-date-price-specs-rumours.html"
       }
     ],
-    "media": []
+    "media": [],
+    "sortDate": "2027-01-06"
   },
   {
     "id": "iqoo-16",
     "brand": "iQOO",
-    "name": "iQOO 16 / 16s",
-    "image": "images/upcoming/iqoo-16.svg",
+    "name": "iQOO 16",
+    "image": "images/upcoming/iqoo-16.jpg",
     "status": "confirmed",
     "launchDate": "2027-01-07",
     "expectedLaunch": "7 Jan 2027",
-    "expectedPrice": null,
-    "summary": "iQOO 16 and iQOO 16s are set to launch on 7 January 2027.",
+    "indiaLaunch": "7 January 2027 (reported, together with iQOO 16s)",
+    "expectedPrice": 89999,
+    "priceRange": "₹86,000 – ₹99,999 (estimates)",
+    "summary": "One of the first phones in India with the 2nm Snapdragon 8 Elite Extreme Gen 6, plus a giant 8,400mAh battery. Already on sale in China.",
     "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
+      "Display": "6.85-inch 2K AMOLED, up to 165Hz",
+      "Processor": "Snapdragon 8 Elite Extreme Gen 6 (2nm) + Q4 gaming chip",
+      "Battery": "8,400mAh",
+      "Charging": "100W wired, 40W wireless",
+      "Storage": "Up to 1TB UFS 4.1",
+      "Software": "OriginOS 7 (Android 17)",
+      "China price": "CNY 5,999 (≈ ₹86,000) for 12GB/256GB"
     },
     "updates": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-24",
         "type": "news",
-        "title": "Launch date: 7 January 2027",
-        "text": "The iQOO 16 and iQOO 16s are reported to launch on January 7, 2027.",
-        "source": "https://www.smartprix.com/bytes/upcoming-smartphone-launches-in-india-december-2026/"
+        "title": "India launch reported for 7 January",
+        "text": "Roundups say iQOO India has set 7 January 2027 for the iQOO 16 and 16s. Some outlets still say the date isn't official, so treat it as likely, not final.",
+        "source": "https://nokiapoweruser.com/january-2027-smartphone-launches-xiaomi-oppo-iqoo-oneplus-realme/"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "Dual-chip setup confirmed for India",
+        "text": "The Indian model keeps the Snapdragon 8 Elite Extreme Gen 6 and the Q4 gaming chip.",
+        "source": "https://www.gizbot.com/mobile/news/iqoo-16-dual-chip-setup-confirmed-for-india-snapdragon-8-elite-extreme-gen-6-q4-gaming-chip-130023.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "India launch confirmed at IMC 2026",
+        "source": "https://gadgets.beebom.com/news/iqoo-16-india-launch-confirmed-at-imc-2026"
       }
     ],
-    "media": []
+    "media": [],
+    "sortDate": "2027-01-07"
+  },
+  {
+    "id": "iqoo-16s",
+    "brand": "iQOO",
+    "name": "iQOO 16s",
+    "image": "images/upcoming/iqoo-16s.jpg",
+    "status": "confirmed",
+    "launchDate": "2027-01-07",
+    "expectedLaunch": "7 Jan 2027",
+    "indiaLaunch": "7 January 2027, alongside the iQOO 16",
+    "expectedPrice": 69999,
+    "priceRange": "Under ₹75,000 (hinted by iQOO India CEO); ₹60k – 70k per reports",
+    "summary": "A cheaper sibling to the iQOO 16 with a Snapdragon 8s Gen 4 and a 7,000mAh+ battery. Already launched in Malaysia.",
+    "specs": {
+      "Display": "6.5-inch 1.5K AMOLED, 144Hz",
+      "Processor": "Snapdragon 8s Gen 4",
+      "Battery": "Above 7,000mAh (per iQOO CEO)",
+      "Malaysia price": "RM3,199 (≈ ₹71,000)"
+    },
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "Price to stay under ₹75,000",
+        "text": "iQOO India CEO Nipun Marya hinted the 16s will be priced under ₹75,000 in India.",
+        "source": "https://www.gizbot.com/mobile/news/iqoo-16s-india-price-under-75000-specifications-launch-details-129983.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "news",
+        "title": "Launched in Malaysia",
+        "source": "https://gadgets.beebom.com/news/iqoo-16s-launched-in-malaysia-key-specs-pricing-availability"
+      }
+    ],
+    "media": [],
+    "sortDate": "2027-01-07"
+  },
+  {
+    "id": "xiaomi-18-pro",
+    "brand": "Xiaomi",
+    "name": "Xiaomi 18 Pro",
+    "image": "images/upcoming/xiaomi-18-pro.jpg",
+    "status": "confirmed",
+    "launchDate": "2027-01-07",
+    "expectedLaunch": "7 Jan 2027",
+    "indiaLaunch": "7 January 2027 — Xiaomi India launch page is live",
+    "expectedPrice": 110000,
+    "priceRange": "₹1 – 1.2 lakh (Gizbot estimate); other estimates are lower",
+    "summary": "Dual 200MP Leica cameras and a second 2.7-inch display on the back. Only the 18 Pro (not the Pro Max) is expected in India.",
+    "specs": {
+      "Display": "6.4-inch LTPO AMOLED, 1–120Hz",
+      "Rear display": "2.7-inch AMOLED, 120Hz, 4,000 nits",
+      "Processor": "Snapdragon 8 Elite Gen 6",
+      "Rear camera": "Dual 200MP Leica",
+      "Battery": "7,000mAh",
+      "Note": "Specs are from the China model"
+    },
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "India launch date: 7 January 2027",
+        "text": "Xiaomi India put up a launch page with the tagline \"Back For More\".",
+        "source": "https://www.gizbot.com/mobile/news/xiaomi-18-pro-india-launch-date-january-7-specs-expected-price-130255.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "news",
+        "title": "Launched globally with dual 200MP cameras",
+        "source": "https://www.gizbot.com/mobile/news/xiaomi-18-pro-18-pro-max-launched-globally-with-dual-200mp-cameras-rear-displays-and-more-129787.html"
+      }
+    ],
+    "media": [],
+    "sortDate": "2027-01-07"
   },
   {
     "id": "oppo-reno-17",
     "brand": "OPPO",
-    "name": "OPPO Reno 17",
+    "name": "OPPO Reno 17 series",
     "image": "images/upcoming/oppo-reno-17.svg",
-    "status": "rumored",
-    "expectedLaunch": "Late Dec 2026 – early Jan 2027",
+    "status": "teased",
+    "launchDate": "2027-01-07",
+    "expectedLaunch": "Around 7 Jan 2027",
+    "indiaLaunch": "Teased on Flipkart; pre-reservation closes 7 Jan 2027",
     "expectedPrice": 70000,
-    "summary": "Tipped for global markets including India, possibly on 23 December. The Reno 17 Pro may skip India this year.",
+    "priceRange": "~₹70,000 for Reno 17 (leak); Reno 17 Pro ~₹80k – 1 lakh, may skip India",
+    "summary": "OPPO has teased the Reno 17 on Flipkart and opened pre-reservations. The Reno 17 Pro has a 200MP camera and a 3.5x periscope in China.",
     "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "~₹70,000 (leak, unconfirmed)"
+      "Display (17 Pro, China)": "6.32-inch AMOLED",
+      "Processor (17 Pro, China)": "MediaTek Dimensity 8550 Super",
+      "Rear camera (17 Pro, China)": "200MP main (OIS) + 50MP 3.5x periscope",
+      "Battery (17 Pro, China)": "7,250mAh, 80W",
+      "Software": "ColorOS 17 (Android 17)"
     },
     "updates": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-24",
+        "type": "official",
+        "title": "India launch teased on Flipkart",
+        "source": "https://www.gizbot.com/mobile/news/oppo-reno-17-india-launch-teased-flipkart-expected-date-price-specs-130521.html"
+      },
+      {
+        "date": "2026-12-24",
         "type": "leak",
-        "title": "Tipped for 23 December, ~₹70,000",
-        "text": "One report tips a 23 December launch including India; other leaks point to early January. Leaked price around ₹70,000 is unconfirmed.",
-        "source": "https://nokiamob.net/2026/12/05/brace-your-wallet-here-are-the-5-biggest-flagship-and-mid-range-phones-launching-in-india-in-december-2026/"
+        "title": "7 January date hinted by pre-reservation",
+        "text": "The pre-reservation window closes at 11:59am on 7 January 2027.",
+        "source": "https://www.gizbot.com/mobile/news/oppo-reno-17-to-launch-on-january-7-in-india-what-we-know-130561.html"
       }
     ],
-    "media": []
+    "media": [],
+    "sortDate": "2027-01-07"
   },
   {
     "id": "oneplus-16r",
@@ -87,107 +201,70 @@
     "name": "OnePlus 16R",
     "image": "images/upcoming/oneplus-16r.svg",
     "status": "rumored",
-    "expectedLaunch": "Late Dec 2026 – Jan 2027",
-    "expectedPrice": null,
-    "summary": "Not officially announced yet. Estimates range from late December 2026 to January 2027.",
+    "expectedLaunch": "Late Dec 2026 – Jan 2027 (tipped)",
+    "indiaLaunch": "Not officially announced",
+    "expectedPrice": 72999,
+    "priceRange": "₹70,000 – ₹75,000 (tipped)",
+    "summary": "Tipped to be OnePlus's top phone in India this cycle, possibly in place of the OnePlus 16. Big upgrades: a 9,000mAh battery and a 200MP camera.",
     "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
+      "Processor": "Snapdragon 8 Elite Gen 5 (leak)",
+      "Rear camera": "200MP main (leak)",
+      "Front camera": "16MP (leak)",
+      "Battery": "9,000mAh, 100W (leak)",
+      "RAM": "Up to 16GB (leak)"
     },
     "updates": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-24",
         "type": "leak",
-        "title": "No official word yet",
-        "text": "OnePlus has not confirmed details or an India date for the 16R; reports estimate late Dec 2026 to Jan 2027.",
-        "source": "https://www.businessoutreach.in/best-upcoming-smartphones-in-india/"
+        "title": "India launch tipped for Dec–Jan",
+        "text": "Reports say the 16R may replace the OnePlus 16 as the top-end model in India.",
+        "source": "https://www.91mobiles.com/hub/oneplus-16r-16-india-launch-tipped-december-january/"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "leak",
+        "title": "Price tipped at ₹70,000 – ₹75,000",
+        "source": "https://www.digit.in/news/mobile-phones/oneplus-16r-may-launch-in-india-soon-check-expected-price-specs-and-more.html"
       }
     ],
-    "media": []
+    "media": [],
+    "sortDate": "2027-01-20"
   },
   {
-    "id": "samsung-galaxy-s27",
+    "id": "galaxy-s27-ultra",
     "brand": "Samsung",
-    "name": "Galaxy S27 series",
-    "image": "images/upcoming/samsung-galaxy-s27.svg",
+    "name": "Galaxy S27 Ultra",
+    "image": "images/upcoming/galaxy-s27-ultra.svg",
     "status": "rumored",
-    "expectedLaunch": "Jan – Feb 2027",
-    "expectedPrice": null,
-    "summary": "Galaxy S27, S27 Pro and S27 Ultra are expected between early January and late February 2027. No date from Samsung yet.",
+    "expectedLaunch": "Feb 2027 (Galaxy Unpacked, tipped)",
+    "indiaLaunch": "Soon after global launch — all S27 models have cleared BIS",
+    "expectedPrice": 149990,
+    "priceRange": "₹1,49,990 (estimate) – ₹1.7 lakh",
+    "summary": "Samsung's next Ultra may get a redesigned camera module and a bigger battery. Leaks point to a February Unpacked; India follows soon after.",
     "specs": {
-      "Models": "S27, S27 Pro, S27 Ultra (reported)",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
+      "Display": "6.9-inch AMOLED, 144Hz (leak)",
+      "Processor": "Snapdragon 8 Elite Gen 6 Pro (leak)",
+      "RAM / storage": "Up to 16GB / 1TB (leak)",
+      "Battery": "5,700mAh (leak)",
+      "Camera": "Three cameras in one horizontal module; 3x zoom may be dropped (leak)",
+      "Europe price": "€1,650 (leak)"
     },
     "updates": [
       {
-        "date": "2026-12-08",
-        "type": "leak",
-        "title": "Launch window: Jan–Feb 2027",
-        "text": "Reports expect the Galaxy S27 lineup between early January and late February 2027.",
-        "source": "https://www.gizbot.com/mobile/news/samsung-galaxy-s27-s27-pro-s27-ultra-launch-date-price-in-india-specs-leaks-130011.html"
-      }
-    ],
-    "media": []
-  },
-  {
-    "id": "redmi-note-17",
-    "brand": "Xiaomi",
-    "name": "Redmi Note 17 series",
-    "image": "images/upcoming/redmi-note-17.svg",
-    "status": "rumored",
-    "expectedLaunch": "Jan 2027 (leak)",
-    "expectedPrice": null,
-    "summary": "Leaks suggest the next Redmi Note series could reach India in January 2027.",
-    "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
-    },
-    "updates": [
-      {
-        "date": "2026-12-08",
-        "type": "leak",
-        "title": "Possible January 2027 India launch",
-        "text": "Based on leaks, the Redmi Note 17 lineup may arrive in India in January 2027.",
-        "source": "https://www.timesbull.com/5-new-phones-launching-in-january-2027-iqoo-xiaomi-redmi-and-realme/"
-      }
-    ],
-    "media": []
-  },
-  {
-    "id": "motorola-signature-27",
-    "brand": "Motorola",
-    "name": "Motorola Signature 27",
-    "image": "images/upcoming/motorola-signature-27.svg",
-    "status": "launched",
-    "launchDate": "2026-12-09",
-    "expectedLaunch": "9 Dec 2026",
-    "expectedPrice": null,
-    "summary": "Launch date was confirmed for 9 December 2026. Update with the final price and specs.",
-    "specs": {
-      "Display": "TBA",
-      "Chipset": "TBA",
-      "Cameras": "TBA",
-      "Battery": "TBA",
-      "India price": "TBA"
-    },
-    "updates": [
-      {
-        "date": "2026-12-01",
+        "date": "2026-12-24",
         "type": "official",
-        "title": "Launch date confirmed: 9 December",
-        "text": "Motorola Signature 27 listed with a confirmed 9 December 2026 launch.",
-        "source": "https://www.smartprix.com/bytes/upcoming-smartphone-launches-in-india-december-2026/"
+        "title": "S27 series clears India's BIS certification",
+        "source": "https://www.gizbot.com/mobile/news/samsung-galaxy-s27-s27-pro-s27-ultra-launch-date-price-in-india-specs-leaks-130011.html"
+      },
+      {
+        "date": "2026-12-24",
+        "type": "leak",
+        "title": "India price tipped at ₹1,49,990",
+        "source": "https://www.digit.in/news/mobile-phones/samsung-galaxy-s27-ultra-leaks-price-in-india-launch-timeline-design-camera-and-other-details-we-know.html"
       }
     ],
-    "media": []
+    "media": [],
+    "sortDate": "2027-02-15"
   }
 ]

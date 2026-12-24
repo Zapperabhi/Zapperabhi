@@ -1,132 +1,115 @@
 (async () => {
   const site = await TMP.mount("prices");
-  const [phones, allHistory] = await Promise.all([
-    TMP.loadJSON("data/phones.json"),
-    TMP.loadJSON("data/price-history.json"),
-  ]);
+  const [phones, allHistory] = await Promise.all([TMP.loadJSON("data/phones.json"), TMP.loadJSON("data/price-history.json")]);
   const p = phones.find((x) => x.id === TMP.param("id"));
   const el = document.getElementById("detail");
-  if (!p) { el.innerHTML = `<div class="card empty">Phone not found. <a href="prices.html">Back to price tracker</a></div>`; return; }
-  document.title = `${p.brand} ${p.name} price history · Track My Phone`;
+  if (!p) { el.innerHTML = `<div class="card empty" style="margin-top:40px">Phone not found. <a href="prices.html">Back to price tracker</a></div>`; return; }
+  document.title = `${p.brand} ${p.name} price in India & price history · Track My Phone`;
   const e = TMP.esc;
   const h = allHistory[p.id] || [];
-  const s = TMP.priceSummary(h);
+  const s = TMP.priceSummary(h, p.launchPrice);
   const last = s ? s.last : {};
-
-  const store = (key, label, color) => `
+  const seg = TMP.SEGMENTS.find((x) => x.key === p.segment);
+  const specs = Object.entries(p.specs || {}).map(([k, v]) => `<tr><th>${e(k)}</th><td>${e(v)}</td></tr>`).join("");
+  const storeRow = (key, label, color) => `
     <div class="store-row">
       <div class="store-name"><span class="dot" style="background:${color}"></span>${label}</div>
-      <div class="num" style="font-weight:800;font-size:1.15rem">${TMP.inr(last[key])}</div>
+      <div class="num" style="font-weight:800">${typeof last[key] === "number" ? TMP.inr(last[key]) : '<span class="muted small" style="font-weight:600">Check on store</span>'}</div>
       <a class="btn btn-${key}" href="${e(TMP.buyUrl(key, p, site))}" target="_blank" rel="noopener nofollow sponsored">Buy on ${label} ↗</a>
     </div>`;
 
   el.innerHTML = `
-    <p class="small"><a href="prices.html">← Price tracker</a> · <a href="prices.html?brand=${encodeURIComponent(p.brand)}">More ${e(p.brand)} phones</a></p>
-    ${s && s.isDemo ? `<div class="notice">This graph uses <b>demo data</b>. Real prices replace it after the first price check.</div>` : ""}
+    <p class="crumbs"><a href="prices.html">← Price tracker</a>${seg ? ` · <a href="prices.html#${seg.key}">${seg.title}</a>` : ""} · <a href="prices.html?brand=${encodeURIComponent(p.brand)}">More ${e(p.brand)}</a></p>
     <div class="detail-head">
-      <div class="img-box"><img src="${e(p.image)}" alt="${e(p.name)}"></div>
-      <div>
-        <div class="muted" style="font-weight:700">${e(p.brand)}</div>
+      <div class="img-tile reveal"><img src="${e(p.image)}" alt="${e(p.brand + " " + p.name)}"></div>
+      <div class="reveal" style="--d:.1s">
+        <span class="eyebrow">${e(p.brand)}</span>
         <h1>${e(p.name)}</h1>
-        <p class="muted">${e(p.variant || "")}</p>
-        <p><span class="num" style="font-size:2rem;font-weight:800">${s ? TMP.inr(s.current) : "—"}</span>
-           &nbsp;${s ? TMP.changePill(s.weekChange, s.weekChangePct) + ' <span class="muted small">vs ' + TMP.fmtDate(s.since) + "</span>" : ""}</p>
-        <div class="chips">${(p.highlights || []).map((x) => `<span class="pill flat">${e(x)}</span>`).join("")}</div>
-      </div>
-    </div>
-    <div class="stats section" style="margin-bottom:16px">
-      <div class="card stat"><div class="label">Launch price</div><div class="value num">${TMP.inr(p.launchPrice)}</div></div>
-      <div class="card stat"><div class="label">Lowest tracked</div><div class="value num" style="color:var(--down)">${s ? TMP.inr(s.lowest) : "—"}</div></div>
-      <div class="card stat"><div class="label">Highest tracked</div><div class="value num" style="color:var(--up)">${s ? TMP.inr(s.highest) : "—"}</div></div>
-      <div class="card stat"><div class="label">Below launch price</div><div class="value num">${s && p.launchPrice ? TMP.inr(p.launchPrice - s.current) : "—"}</div></div>
-    </div>
-    <div class="card pad">
-      <div class="section-head" style="margin-bottom:8px">
-        <h2 style="margin:0">Price history</h2>
-        <div class="chips" id="range">
-          <button class="chip" data-d="30">1M</button><button class="chip" data-d="90">3M</button><button class="chip active" data-d="0">All</button>
+        <p class="muted" style="margin-bottom:6px">${e(p.variant || "")} · ${e(p.tagline || "")}</p>
+        <div class="big-price num">${s ? TMP.inr(s.current) : "—"}</div>
+        <p style="margin:6px 0 18px">${s && s.points > 1 ? TMP.changePill(s.launchChange, s.launchChangePct, " vs launch") : '<span class="pill flat">Launch price</span>'}
+          ${s && s.weekChange != null ? " " + TMP.changePill(s.weekChange, s.weekChangePct, " this week") : ""}
+          <span class="muted small"> · as of ${last.date ? TMP.fmtDate(last.date) : "—"}</span></p>
+        <div class="btn-row">
+          <a class="btn btn-amazon" href="${e(TMP.buyUrl("amazon", p, site))}" target="_blank" rel="noopener nofollow sponsored">Buy on Amazon</a>
+          <a class="btn btn-flipkart" href="${e(TMP.buyUrl("flipkart", p, site))}" target="_blank" rel="noopener nofollow sponsored">Buy on Flipkart</a>
         </div>
       </div>
-      <div class="legend" style="margin-bottom:8px">
-        <span><span class="dot" style="background:var(--amazon)"></span> Amazon</span>
-        <span><span class="dot" style="background:var(--flipkart)"></span> Flipkart</span>
-      </div>
-      <div class="chart-box" id="chart"></div>
     </div>
-    <div class="card pad section">
-      <h2>Where to buy</h2>
-      ${store("amazon", "Amazon", "var(--amazon)")}
-      ${store("flipkart", "Flipkart", "var(--flipkart)")}
-      <p class="muted small" style="margin:12px 0 0">Last checked: ${last.date ? TMP.fmtDate(last.date) : "—"}. Prices on the store can change at any time.</p>
+    <div class="stats reveal" style="margin:30px 0 18px">
+      <div class="card stat"><div class="label">Launch price</div><div class="value num">${TMP.inr(p.launchPrice)}</div><div class="muted small">${p.launchDate ? TMP.fmtDate(p.launchDate) : ""}</div></div>
+      <div class="card stat"><div class="label">Lowest recorded</div><div class="value num" style="color:var(--down)">${s ? TMP.inr(s.lowest) : "—"}</div></div>
+      <div class="card stat"><div class="label">Highest recorded</div><div class="value num" style="color:var(--up)">${s ? TMP.inr(s.highest) : "—"}</div></div>
+      <div class="card stat"><div class="label">Change since launch</div><div class="value num">${s && s.launchChange != null ? (s.launchChange > 0 ? "+" : s.launchChange < 0 ? "−" : "") + TMP.inr(Math.abs(s.launchChange)) : "—"}</div></div>
+    </div>
+    <div class="card pad reveal">
+      <div class="section-head" style="margin-bottom:10px">
+        <h2 style="font-size:1.6rem;margin:0">Price history</h2>
+        <div class="chips" id="range"><button class="chip" data-d="30">1M</button><button class="chip" data-d="90">3M</button><button class="chip active" data-d="0">All</button></div>
+      </div>
+      <div class="legend" id="legend" style="margin-bottom:10px"></div>
+      <div class="chart-box" id="chart"></div>
+      <p class="muted small" style="margin:12px 0 0">Points marked “reported” are launch and retail prices from news reports. Amazon and Flipkart lines appear once the automatic price check runs every 2 days.</p>
+    </div>
+    <div class="grid grid-2" style="margin:18px 0 30px">
+      <div class="card pad reveal"><h2 style="font-size:1.6rem">Key specifications</h2><table class="specs">${specs}</table></div>
+      <div class="card pad reveal" style="--d:.1s"><h2 style="font-size:1.6rem">Where to buy</h2>
+        ${storeRow("amazon", "Amazon", "var(--amazon)")}${storeRow("flipkart", "Flipkart", "var(--flipkart)")}
+        ${(p.sources || []).length ? `<h3 style="margin-top:22px">Sources</h3><div class="sources">${p.sources.map((u) => `<a href="${e(u)}" target="_blank" rel="noopener nofollow">${e(new URL(u).hostname.replace("www.", ""))} ↗</a>`).join("")}</div>` : ""}
+      </div>
     </div>`;
 
+  const used = TMP.STORES.filter((st) => h.some((pt) => typeof pt[st.key] === "number"));
+  document.getElementById("legend").innerHTML = used.map((st) => `<span><span class="dot" style="background:${st.color}"></span>${st.label}</span>`).join("");
   const chartEl = document.getElementById("chart");
   let days = 0;
-  const draw = () => drawChart(chartEl, h, days);
-  draw();
+  const draw = (animate) => drawChart(chartEl, h, days, used, animate);
+  draw(true);
   document.getElementById("range").addEventListener("click", (ev) => {
-    const d = ev.target.dataset.d;
-    if (d == null) return;
-    days = +d;
-    [...ev.currentTarget.children].forEach((c) => c.classList.toggle("active", c === ev.target));
-    draw();
+    const d = ev.target.dataset.d; if (d == null) return;
+    days = +d; [...ev.currentTarget.children].forEach((c) => c.classList.toggle("active", c === ev.target)); draw(true);
   });
-  addEventListener("resize", draw);
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => draw(false), 150); });
+  TMP.reveal();
 })();
 
-function drawChart(box, history, days) {
+function drawChart(box, history, days, series, animate) {
   let pts = history.filter((p) => TMP.bestOf(p) != null);
-  if (days && pts.length) {
-    const cut = new Date(pts[pts.length - 1].date); cut.setDate(cut.getDate() - days);
-    pts = pts.filter((p) => new Date(p.date) >= cut);
-  }
-  if (pts.length < 2) { box.innerHTML = `<div class="empty">Not enough data for a graph yet.</div>`; return; }
-
-  const W = Math.max(320, box.clientWidth || 800), H = W < 500 ? 240 : 300;
-  const m = { l: 56, r: 12, t: 12, b: 28 };
-  const series = [["amazon", "var(--amazon)"], ["flipkart", "var(--flipkart)"]];
-  const vals = pts.flatMap((p) => series.map(([k]) => p[k]).filter((v) => typeof v === "number"));
+  if (days && pts.length) { const cut = TMP.toDate(pts[pts.length - 1].date); cut.setDate(cut.getDate() - days); const f = pts.filter((p) => TMP.toDate(p.date) >= cut); if (f.length) pts = f; }
+  if (!pts.length) { box.innerHTML = `<div class="empty">No prices recorded yet.</div>`; return; }
+  const W = Math.max(320, box.clientWidth || 800), H = W < 520 ? 240 : 300, m = { l: 60, r: 18, t: 18, b: 30 };
+  const vals = pts.flatMap((p) => series.map((s) => p[s.key]).filter((v) => typeof v === "number"));
   let min = Math.min(...vals), max = Math.max(...vals);
-  const pad = (max - min) * 0.15 || max * 0.05; min -= pad; max += pad;
-  const t0 = +new Date(pts[0].date), t1 = +new Date(pts[pts.length - 1].date);
-  const x = (d) => m.l + ((+new Date(d) - t0) / (t1 - t0 || 1)) * (W - m.l - m.r);
+  const pad = (max - min) * 0.25 || max * 0.08; min -= pad; max += pad;
+  const t0 = +TMP.toDate(pts[0].date), t1 = +TMP.toDate(pts[pts.length - 1].date);
+  const single = t1 === t0;
+  const x = (d) => single ? (m.l + W - m.r) / 2 : m.l + ((+TMP.toDate(d) - t0) / (t1 - t0)) * (W - m.l - m.r);
   const y = (v) => m.t + (1 - (v - min) / (max - min)) * (H - m.t - m.b);
-
   let g = "";
-  for (let i = 0; i <= 4; i++) {
-    const v = min + ((max - min) * i) / 4, yy = y(v);
-    g += `<line class="grid-line" x1="${m.l}" x2="${W - m.r}" y1="${yy}" y2="${yy}"/><text class="axis-label" x="${m.l - 8}" y="${yy + 4}" text-anchor="end">${TMP.inr(v)}</text>`;
+  for (let i = 0; i <= 4; i++) { const v = min + ((max - min) * i) / 4, yy = y(v); g += `<line class="grid-line" x1="${m.l}" x2="${W - m.r}" y1="${yy}" y2="${yy}"/><text class="axis-label" x="${m.l - 8}" y="${yy + 4}" text-anchor="end">${TMP.inr(v)}</text>`; }
+  const ticks = single ? [pts[0]] : [...new Map([0, 0.25, 0.5, 0.75, 1].map((k) => { const t = t0 + k * (t1 - t0); return [k, { date: new Date(t).toISOString().slice(0, 10) }]; })).values()];
+  for (const p of ticks) g += `<text class="axis-label" x="${x(p.date)}" y="${H - 8}" text-anchor="middle">${TMP.toDate(p.date).toLocaleDateString("en-IN", { month: "short", year: "2-digit" })}</text>`;
+  let lines = "", dots = "";
+  for (const s of series) {
+    const sp = pts.filter((p) => typeof p[s.key] === "number");
+    if (sp.length > 1) {
+      const d = sp.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p[s.key]).toFixed(1)}`).join(" ");
+      lines += `<path class="${animate ? "draw" : ""}" d="${d}" fill="none" stroke="${s.color}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+    }
+    dots += sp.map((p) => `<circle cx="${x(p.date)}" cy="${y(p[s.key])}" r="5" fill="${s.color}" stroke="var(--surface)" stroke-width="2.5"/>`).join("");
   }
-  const ticks = Math.min(5, pts.length);
-  for (let i = 0; i < ticks; i++) {
-    const p = pts[Math.round((i * (pts.length - 1)) / (ticks - 1 || 1))];
-    const d = new Date(p.date).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-    g += `<text class="axis-label" x="${x(p.date)}" y="${H - 8}" text-anchor="middle">${d}</text>`;
-  }
-  const lines = series.map(([k, c]) => {
-    const d = pts.filter((p) => typeof p[k] === "number").map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p[k]).toFixed(1)}`).join(" ");
-    return d ? `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>` : "";
-  }).join("");
-
-  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price history graph">${g}${lines}
-    <line id="cx" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" stroke-dasharray="3 3" style="display:none"/>
-    <g id="dots"></g></svg><div class="chart-tip" id="tip"></div>`;
-
-  const svg = box.querySelector("svg"), tip = box.querySelector("#tip"), cx = box.querySelector("#cx"), dots = box.querySelector("#dots");
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price history graph">${g}${lines}${dots}
+    <line id="cx" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" stroke-dasharray="3 3" style="display:none"/><g id="hl"></g></svg><div class="chart-tip" id="tip"></div>`;
+  box.querySelectorAll("path.draw").forEach((p) => p.style.setProperty("--len", Math.ceil(p.getTotalLength())));
+  const svg = box.querySelector("svg"), tip = box.querySelector("#tip"), cx = box.querySelector("#cx"), hl = box.querySelector("#hl");
   svg.addEventListener("pointermove", (ev) => {
-    const r = svg.getBoundingClientRect();
-    const px = ((ev.clientX - r.left) / r.width) * W;
-    let best = pts[0];
-    for (const p of pts) if (Math.abs(x(p.date) - px) < Math.abs(x(best.date) - px)) best = p;
-    const bx = x(best.date);
+    const r = svg.getBoundingClientRect(), px = ((ev.clientX - r.left) / r.width) * W;
+    let best = pts[0]; for (const p of pts) if (Math.abs(x(p.date) - px) < Math.abs(x(best.date) - px)) best = p;
+    const bx = x(best.date), ss = series.filter((s) => typeof best[s.key] === "number");
     cx.setAttribute("x1", bx); cx.setAttribute("x2", bx); cx.style.display = "";
-    dots.innerHTML = series.filter(([k]) => typeof best[k] === "number")
-      .map(([k, c]) => `<circle cx="${bx}" cy="${y(best[k])}" r="4.5" fill="${c}" stroke="var(--surface)" stroke-width="2"/>`).join("");
-    const topY = Math.min(...series.filter(([k]) => typeof best[k] === "number").map(([k]) => y(best[k])));
-    tip.style.display = "block";
-    tip.style.left = (bx / W) * r.width + "px";
-    tip.style.top = (topY / H) * r.height + "px";
-    tip.innerHTML = `<b>${TMP.fmtDate(best.date)}</b><br>Amazon: ${TMP.inr(best.amazon)}<br>Flipkart: ${TMP.inr(best.flipkart)}`;
+    hl.innerHTML = ss.map((s) => `<circle cx="${bx}" cy="${y(best[s.key])}" r="7" fill="${s.color}" stroke="var(--surface)" stroke-width="3"/>`).join("");
+    tip.style.display = "block"; tip.style.left = (bx / W) * r.width + "px"; tip.style.top = (Math.min(...ss.map((s) => y(best[s.key]))) / H) * r.height + "px";
+    tip.innerHTML = `<b>${TMP.fmtDate(best.date)}</b><br>${ss.map((s) => `${s.label}: ${TMP.inr(best[s.key])}`).join("<br>")}${best.note ? `<br><span style="opacity:.75">${TMP.esc(best.note)}</span>` : ""}`;
   });
-  svg.addEventListener("pointerleave", () => { tip.style.display = "none"; cx.style.display = "none"; dots.innerHTML = ""; });
+  svg.addEventListener("pointerleave", () => { tip.style.display = "none"; cx.style.display = "none"; hl.innerHTML = ""; });
 }

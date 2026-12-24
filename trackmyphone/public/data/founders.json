@@ -1,0 +1,23 @@
+[
+  {
+    "handle": "Gadgetsdata",
+    "name": "@Gadgetsdata",
+    "image": "images/founders/Gadgetsdata.jpg",
+    "role": "Co-founder",
+    "bio": "Tracks smartphone leaks, launch dates and specs, and shares them with the community on X."
+  },
+  {
+    "handle": "abhishek",
+    "name": "@abhishek",
+    "image": "images/founders/abhishek.jpg",
+    "role": "Co-founder",
+    "bio": "Talks about smartphones, new launches and what's actually worth buying."
+  },
+  {
+    "handle": "saaaanjjjuuu",
+    "name": "@saaaanjjjuuu",
+    "image": "images/founders/saaaanjjjuuu.jpg",
+    "role": "Co-founder",
+    "bio": "Follows phone deals and price drops so you know the right time to buy."
+  }
+]

@@ -3,11 +3,12 @@
   "private": true,
   "type": "module",
   "description": "Track My Phone - upcoming phone leaks and price tracker (static site)",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "placeholders": "node scripts/make-placeholders.mjs",
-    "demo-data": "node scripts/seed-demo-history.mjs",
     "fetch-prices": "node scripts/fetch-prices.mjs",
     "add-price": "node scripts/add-price.mjs",
     "add-media": "node scripts/add-media.mjs",

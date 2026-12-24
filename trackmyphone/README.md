@@ -21,10 +21,13 @@ trackmyphone/
 │  ├─ price-phone.html     One phone: graph + buy links (?id=...)
 │  ├─ data/                ← ALL CONTENT IS HERE (edit these files)
 │  │  ├─ site.json             site name + affiliate IDs (empty for now)
-│  │  ├─ upcoming.json         upcoming phones, specs, leaks, media
-│  │  ├─ phones.json           phones whose price we track + store links
-│  │  └─ price-history.json    price history (written by the scripts)
+│  │  ├─ founders.json         the three founders: X handle, photo, short bio
+│  │  ├─ upcoming.json         upcoming phones (Jan 2027), specs, leaks, media
+│  │  ├─ phones.json           price-tracked phones, segment (under-30k/50k/80k), specs, store links
+│  │  └─ price-history.json    price points (launch + reported prices, then fetched prices)
 │  ├─ images/
+│  │  ├─ logo.svg, logo-mark.svg, favicon.svg   the Track My Phone logo
+│  │  ├─ founders/         founders' X profile photos
 │  │  ├─ phones/           images for price-tracked phones
 │  │  ├─ upcoming/         images for upcoming phones
 │  │  └─ media/            leaked renders / extra photos
@@ -55,7 +58,8 @@ Then open http://localhost:8080. Opening the HTML file directly (double-click) w
 | Add an image | put it in `public/images/media/`, then `npm run add-media -- iqoo-16 images/media/file.jpg "Leaked render"` |
 | Change specs, price, status, launch date | edit `public/data/upcoming.json` |
 | Add a new upcoming phone | copy one block in `upcoming.json`, change `id` (lowercase-with-dashes) and fields |
-| Add a phone to the price tracker | copy one block in `phones.json`, then run `npm run placeholders` for an image |
+| Add a phone to the price tracker | copy one block in `phones.json`, set `"segment"` to `under-30k`, `under-50k` or `under-80k`, add its image (or run `npm run placeholders`) |
+| Change a founder's bio or photo | edit `public/data/founders.json` / replace the file in `public/images/founders/` |
 | Replace a placeholder image | put `xyz.jpg` in `public/images/phones/` and set `"image": "images/phones/xyz.jpg"` |
 | Add a price by hand | `npm run add-price -- google-pixel-9a flipkart 41999` |
 
@@ -65,7 +69,7 @@ Upcoming-phone `status` values are `rumored`, `teased`, `confirmed` and `launche
 
 1. In `public/data/phones.json`, fill in `productUrl` for each store with the **exact product page** (for example `https://www.amazon.in/dp/B0XXXXXXX` or the Flipkart product page link). The **Buy** buttons also use these links. If a link is empty, the button falls back to a store search.
 2. Run `npm run fetch-prices` (or `npm run fetch-prices -- --dry` to only print the prices).
-3. The prices for today are added to `price-history.json`. The first real price for a phone removes its **demo** data automatically.
+3. The prices for today are added to `price-history.json` next to the launch and reported prices that are already there, and the graph shows each store as its own line.
 
 **Automatic run:** `.github/workflows/fetch-prices.yml` runs the fetch on GitHub every 2 days and commits the new prices, and Cloudflare then redeploys the site. You can also run it from the GitHub **Actions** tab with **Run workflow**.
 
