@@ -1,45 +1,165 @@
 {
   "vivo-t5x": [
-    { "date": "2026-03-17", "price": 18999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 27999, "note": "Retail price reported in Dec 2026 (after memory-cost price hikes)" }
+    {
+      "date": "2026-03-17",
+      "price": 18999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 27999,
+      "note": "Retail price reported in Dec 2026 (after memory-cost price hikes)"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 27999
+    }
   ],
   "poco-x7-pro": [
-    { "date": "2025-01-09", "price": 29999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 25999, "note": "Retail price reported in Dec 2026" }
+    {
+      "date": "2025-01-09",
+      "price": 29999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 25999,
+      "note": "Retail price reported in Dec 2026"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 25999
+    }
   ],
   "realme-p4-power": [
-    { "date": "2026-01-29", "price": 25999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 29999, "note": "Retail price reported in Dec 2026" }
+    {
+      "date": "2026-01-29",
+      "price": 25999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 29999,
+      "note": "Retail price reported in Dec 2026"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 29999
+    }
   ],
   "moto-edge-70-fusion": [
-    { "date": "2026-03-06", "price": 29999, "note": "Launch price" }
+    {
+      "date": "2026-03-06",
+      "price": 29999,
+      "note": "Launch price"
+    }
   ],
   "iqoo-15r": [
-    { "date": "2026-02-24", "price": 44999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 46999, "note": "Price after iQOO's official price revision" }
+    {
+      "date": "2026-02-24",
+      "price": 44999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 46999,
+      "note": "Price after iQOO's official price revision"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 59738
+    }
   ],
   "nothing-phone-4a-pro": [
-    { "date": "2026-03-05", "price": 39999, "note": "Launch price" }
+    {
+      "date": "2026-03-05",
+      "price": 39999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 49999
+    }
   ],
   "poco-x8-pro-max": [
-    { "date": "2026-03-17", "price": 42999, "note": "Launch price" }
+    {
+      "date": "2026-03-17",
+      "price": 42999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 48999
+    }
   ],
   "vivo-v70": [
-    { "date": "2026-02-19", "price": 45999, "note": "Launch price" }
+    {
+      "date": "2026-02-19",
+      "price": 45999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 59999
+    }
   ],
   "oneplus-15r": [
-    { "date": "2025-12-17", "price": 47999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 59999, "note": "Price reported in Dec 2026 (after price hike)" }
+    {
+      "date": "2025-12-17",
+      "price": 47999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 59999,
+      "note": "Price reported in Dec 2026 (after price hike)"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 59899
+    }
   ],
   "galaxy-s26": [
-    { "date": "2026-02-25", "price": 87999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 75999, "note": "Retail price reported in Dec 2026" }
+    {
+      "date": "2026-02-25",
+      "price": 87999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 75999,
+      "note": "Retail price reported in Dec 2026"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 107999
+    }
   ],
   "vivo-x300-fe": [
-    { "date": "2026-05-06", "price": 79999, "note": "Launch price" },
-    { "date": "2026-12-10", "price": 79999, "note": "Retail price reported in Dec 2026" }
+    {
+      "date": "2026-05-06",
+      "price": 79999,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 79999,
+      "note": "Retail price reported in Dec 2026"
+    },
+    {
+      "date": "2026-12-24",
+      "flipkart": 94999
+    }
   ],
   "iphone-17e": [
-    { "date": "2026-03-02", "price": 64900, "note": "Launch price" }
+    {
+      "date": "2026-03-02",
+      "price": 64900,
+      "note": "Launch price"
+    },
+    {
+      "date": "2026-12-24",
+      "amazon": 74990
+    }
   ]
 }
