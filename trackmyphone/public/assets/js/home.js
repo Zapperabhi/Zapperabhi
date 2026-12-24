@@ -39,33 +39,18 @@
     }, { passive: true });
   }
 
-  /* Founders */
+  /* Founders: short "by" line in the hero + cards in the About section */
+  document.getElementById("byline").innerHTML = `<span class="avs">${founders.map((f) => `<img src="${e(f.image)}" alt="">`).join("")}</span>
+    <span>An initiative by ${founders.map((f) => `<a href="https://x.com/${encodeURIComponent(f.handle)}" target="_blank" rel="noopener">@${e(f.handle)}</a>`).join(", ").replace(/, ([^,]*)$/, " &amp; $1")}</span>`;
   document.getElementById("founders").innerHTML = founders.map((f, i) => `
     <div class="card founder reveal" style="--d:${i * 0.1}s">
-      <div class="avatar"><img src="${e(f.image)}" alt="${e(f.name)}" loading="lazy"></div>
-      <div class="handle">${e(f.name)}</div>
-      <div class="role">${e(f.role || "")}</div>
+      <div class="founder-top"><div class="avatar"><img src="${e(f.image)}" alt="${e(f.name)}" loading="lazy"></div>
+      <div><div class="handle">${e(f.name)}</div><div class="role">${e(f.role || "")}</div></div></div>
       <p>${e(f.bio || "").replace(/@(\w{1,15})/g, '<a href="https://x.com/$1" target="_blank" rel="noopener">@$1</a>')}</p>
       <a class="x-link" href="https://x.com/${encodeURIComponent(f.handle)}" target="_blank" rel="noopener">𝕏 Follow @${e(f.handle)}</a>
     </div>`).join("");
 
-  /* Stats with count-up */
-  const confirmed = upcoming.filter((u) => u.launchDate && u.launchDate.startsWith("2027-01")).length;
-  const stats = [[upcoming.length, "upcoming phones tracked"], [confirmed, "launching in Jan 2027"], [phones.length, "phones in the price tracker"], [liveSegs.length, "budget segments"]];
-  document.getElementById("stats").innerHTML = stats.map(([n, l], i) =>
-    `<div class="reveal" style="--d:${i * 0.08}s"><div class="big grad-text" data-count="${n}">${n}</div><div class="lbl">${l}</div></div>`).join("");
-  const counters = document.querySelectorAll("[data-count]");
-  const run = (el) => {
-    const end = +el.dataset.count, t0 = performance.now(); el.textContent = "0";
-    const step = (t) => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  };
-  if ("IntersectionObserver" in window) {
-    const o = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { run(x.target); o.unobserve(x.target); } }), { threshold: 0.5 });
-    counters.forEach((c) => o.observe(c));
-  } else counters.forEach((c) => (c.textContent = c.dataset.count));
-
-  /* Upcoming rail */
+  /* Upcoming phones grid */
   const sorted = [...upcoming].sort((a, b) => (a.sortDate || "9").localeCompare(b.sortDate || "9"));
   document.getElementById("soon").innerHTML = sorted.map((u, i) => TMP.upcomingCard(u, i)).join("");
 

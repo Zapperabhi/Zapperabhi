@@ -50,7 +50,7 @@
       </div>
       <div class="legend" id="legend" style="margin-bottom:10px"></div>
       <div class="chart-box" id="chart"></div>
-      <p class="muted small" style="margin:12px 0 0">Points marked “reported” are launch and retail prices from news reports. Amazon and Flipkart lines appear once the automatic price check runs every 2 days.</p>
+      <p class="muted small" style="margin:12px 0 0">“Reported price” points are launch and retail prices from news reports. Amazon and Flipkart prices are checked automatically every 2 days.</p>
     </div>
     <div class="grid grid-2" style="margin:18px 0 30px">
       <div class="card pad reveal"><h2 style="font-size:1.6rem">Key specifications</h2><table class="specs">${specs}</table></div>

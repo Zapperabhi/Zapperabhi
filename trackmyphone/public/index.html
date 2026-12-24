@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#7c3aed">
 <title>Track My Phone — upcoming phones, leaks & price tracker</title>
@@ -19,57 +19,46 @@
 <main id="app">
 <section class="hero">
   <div class="wrap">
-    <img class="hero-logo" src="images/logo-mark.svg" alt="">
     <span class="eyebrow">India&#39;s smartphone tracker</span>
     <h1>Every new phone.<br><span class="grad-text">Every price drop.</span></h1>
-    <p class="lead" style="margin:0 auto 28px">Leaks, launch dates and expected India prices before a phone arrives, and honest price tracking once it does.</p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn btn-primary" href="upcoming.html">Upcoming phones</a>
-      <a class="btn btn-ghost" href="prices.html">Track prices</a>
-    </div>
+    <p class="lead" style="margin:0 auto 22px">Upcoming launches, leaks and expected India prices, plus live price tracking for the best phones in every budget.</p>
+    <div class="by-line" id="byline"></div>
+    <nav class="quick-nav" aria-label="Jump to section">
+      <a href="#upcoming">📅 January 2027 launches</a>
+      <a href="#prices">₹ Price tracker</a>
+      <a href="#about">👋 About us</a>
+    </nav>
     <div class="phone-fan" id="fan" aria-hidden="true"></div>
   </div>
 </section>
-<section class="section" id="about">
-  <div class="wrap center">
-    <span class="eyebrow reveal">Who&#39;s behind this</span>
-    <h2 class="reveal">An initiative by three people<br>who talk smartphones every day.</h2>
-    <p class="lead reveal">Track My Phone is built by three smartphone creators on X. We follow every leak, launch and price change, so you don&#39;t have to.</p>
-    <div class="founders" id="founders"></div>
-  </div>
-</section>
-<section class="section alt">
-  <div class="wrap"><div class="stats-band" id="stats"></div></div>
-</section>
-<section class="section">
+<section class="section" id="upcoming">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="eyebrow">Launching in January 2027</span><h2>Upcoming &amp; leaked phones</h2></div>
-      <a href="upcoming.html">See all with full specs →</a>
+      <div><span class="eyebrow">Upcoming &amp; leaked</span><h2>Launching in January 2027</h2></div>
+      <a href="upcoming.html">All leaks &amp; full specs →</a>
     </div>
-    <div class="rail" id="soon"></div>
+    <div class="grid grid-4" id="soon"></div>
   </div>
 </section>
-<section class="section alt">
+<section class="section alt" id="prices">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="eyebrow">Price tracker</span><h2>Best value, by budget.</h2></div>
+      <div><span class="eyebrow">Price tracker</span><h2>Best phones by budget</h2></div>
       <a href="prices.html">Open price tracker →</a>
     </div>
     <div class="seg-tiles" id="segs"></div>
   </div>
 </section>
-<section class="section">
+<section class="section" id="about">
   <div class="wrap">
-    <div class="cta reveal">
-      <h2>Buying a phone soon?</h2>
-      <p class="lead" style="margin:0 auto 22px;color:rgba(255,255,255,.85)">Check what is launching next month and how prices have moved before you pay.</p>
-      <a class="btn" href="prices.html">Compare prices</a>
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Who&#39;s behind this</span><h2>An initiative by three people who talk smartphones</h2></div>
     </div>
+    <div class="founders" id="founders"></div>
   </div>
 </section>
 </main>
-<script src="assets/js/common.js"></script>
-<script src="assets/js/home.js"></script>
+<script src="assets/js/common.js?v=3"></script>
+<script src="assets/js/home.js?v=3"></script>
 </body>
 </html>
